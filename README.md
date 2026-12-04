@@ -68,24 +68,17 @@ Open the local URL printed by Streamlit (normally `http://localhost:8501`). Run 
 
 ## GitHub Actions
 
-`.github/workflows/tests.yml` installs the declared requirements on Python 3.12 and runs the pytest suite for pushes and pull requests. The workflow uses no credentials or external data services.
+The public repository is [soumyasoni543-byte/MERIDIAN-MA-LBO-Intelligence](https://github.com/soumyasoni543-byte/MERIDIAN-MA-LBO-Intelligence), on the `main` branch. Its GitHub Actions workflow at `.github/workflows/tests.yml` installs the declared requirements on Python 3.12 and runs the pytest suite for pushes and pull requests. The workflow uses no credentials or external data services.
 
 ## Streamlit Community Cloud deployment
 
-1. Add this project to a GitHub repository using GitHub Desktop (see below).
-2. In Streamlit Community Cloud, create an app from that repository and select `dashboard/app.py` as the entrypoint.
-3. Select Python 3.12 if the deployment settings offer a runtime choice. Streamlit installs packages from the root `requirements.txt`.
-4. No application secrets are required. Do not add local `.env` or `.streamlit/secrets.toml` files to Git.
+The repository is prepared for deployment; a Community Cloud app has not been created. In Streamlit Community Cloud, create an app from `soumyasoni543-byte/MERIDIAN-MA-LBO-Intelligence`, branch `main`, entrypoint `dashboard/app.py`. In Advanced settings, choose Python 3.12. Community Cloud installs dependencies from the root `requirements.txt`; the app requires no credentials or secrets.
 
-The app reads its inputs using paths relative to its own source file, so the entrypoint can run from the repository root in a clean deployment. The local SQLite database is regenerated from source CSV files at app startup.
+The app reads inputs from repository-relative paths, so it runs from the repository root in a clean deployment. Its local SQLite database is initialized from checked-in source CSV files at app startup; no database file is required in Git.
 
-## Publish with GitHub Desktop
+## GitHub Desktop
 
-1. Open GitHub Desktop and choose **File → Add Local Repository**, then select the MERIDIAN project folder.
-2. If GitHub Desktop says the folder is not a Git repository, choose **Create a Repository** for this existing project folder. Keep the existing files and use the included `.gitignore`.
-3. Review the changes list. Confirm `.venv`, caches, SQLite, exports and secrets are absent; retain the final reconciled workbook, pitchbook and report under `deliverables/`.
-4. Commit the project and publish to the intended GitHub account/repository. Choose public or private visibility deliberately; publication is not performed by this project.
-
+The published checkout is a Git repository with a clean `main` worktree. To manage it locally in GitHub Desktop, use **File → Add Local Repository** and select the folder containing this README and `.git`. The original working folder may remain separate; do not create a nested repository inside it. `.gitignore` keeps environments, caches, databases, exports, secrets and intermediate workbook iterations out of the commit.
 ## Validation
 
 Latest validation: **11 pytest tests passed**, including a dashboard AppTest. A clean Python 3.12 environment installed the declared requirements and rendered all seven tabs with zero app exceptions. The reconciled workbook's key LBO outputs tie to Python. Detailed evidence and remaining visual-review limitations are recorded in [validation status](docs/validation_status.md).
