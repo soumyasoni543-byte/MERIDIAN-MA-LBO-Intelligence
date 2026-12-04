@@ -1,0 +1,22 @@
+{
+  "case_label": "Hypothetical sponsor LBO — illustrative assumptions",
+  "forecast_years": 5,
+  "entry_ev_ebitda": 18.0,
+  "exit_ev_ebitda": 16.0,
+  "debt_to_ebitda": 5.0,
+  "cash_interest_rate": 0.075,
+  "term_loan_interest_rate": 0.07,
+  "junior_debt_interest_rate": 0.10,
+  "term_loan_amortization_pct": 0.01,
+  "tax_rate": 0.21,
+  "revenue_growth": 0.06,
+  "ebitda_margin": 0.42,
+  "da_pct_revenue": 0.025,
+  "capex_pct_revenue": 0.03,
+  "nwc_pct_revenue": 0.02,
+  "entry_fees_pct_ev": 0.02,
+  "minimum_cash": 500.0,
+  "sweep_pct": 0.75,
+  "seed": 42,
+  "monte_carlo_trials": 5000
+}

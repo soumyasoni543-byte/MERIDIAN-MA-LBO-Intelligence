@@ -1,0 +1,3 @@
+metric,period,value,currency,units,source_id,source_url,published_date,available_as_of,classification
+net_revenue,FY2021,8803,USD,millions,S004,https://investor.activision.com/news-releases/news-release-details/activision-blizzard-announces-fourth-quarter-and-2021-financial,2022-02-03,2022-02-03,retrospective_reported_gaap
+operating_income,FY2021,3259,USD,millions,S004,https://investor.activision.com/news-releases/news-release-details/activision-blizzard-announces-fourth-quarter-and-2021-financial,2022-02-03,2022-02-03,retrospective_reported_gaap
