@@ -78,7 +78,7 @@ The app reads inputs from repository-relative paths, so it runs from the reposit
 
 ## GitHub Desktop
 
-The published checkout is a Git repository with a clean `main` worktree. To manage it locally in GitHub Desktop, use **File → Add Local Repository** and select the folder containing this README and `.git`. The original working folder may remain separate; do not create a nested repository inside it. `.gitignore` keeps environments, caches, databases, exports, secrets and intermediate workbook iterations out of the commit.
+The published checkout is a Git repository with a clean `main` worktree. In GitHub Desktop, use **File → Add Local Repository** and select the project root containing `.git`, this `README.md`, and `dashboard/`. `.gitignore` keeps environments, caches, databases, exports, secrets and intermediate workbook iterations out of the commit.
 ## Validation
 
 Latest validation: **11 pytest tests passed**, including a dashboard AppTest. A clean Python 3.12 environment installed the declared requirements and rendered all seven tabs with zero app exceptions. The reconciled workbook's key LBO outputs tie to Python. Detailed evidence and remaining visual-review limitations are recorded in [validation status](docs/validation_status.md).
